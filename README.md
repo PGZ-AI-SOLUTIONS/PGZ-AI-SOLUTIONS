@@ -27,4 +27,4 @@ documentation products (Nuance DAX and IRIS).
 
 The code of my projects is private. I'm happy to walk through it, or give you a login to try HAIOS.
 
-📫 [Web resume](https://pugazhenthi-n.vercel.app) · [LinkedIn](https://www.linkedin.com/in/pugazhenthi-n-b001a7222)
+📫 [Web resume](https://pugazhenthi-resume.vercel.app) · [LinkedIn](https://www.linkedin.com/in/pugazhenthi-n-b001a7222)
