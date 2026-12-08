@@ -11,6 +11,12 @@ image generation, files and more. I designed it and direct a team of AI coding a
 written specs, independent reviews, automated test gates and release checks.
 10 production releases between 29 Oct and 17 Nov 2026.
 
+**[Free tools](https://tools.pigravityzero.com)**: 44 free tools for PDFs, photos, documents, time and maths.
+They run entirely in your browser, so files never leave your device. No sign-up.
+
+**[Metric Time](https://pigravityzero.com/metric-time)**: a fun science page. A live clock in kilo, mega and
+gigaseconds, your gigasecond birthday, and Mars time.
+
 **Smokepic**, my first AI product, an image-generation app. Its prompt board and Darkroom photo editor
 now live inside HAIOS.
 
